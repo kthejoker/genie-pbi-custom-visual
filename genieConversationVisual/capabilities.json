@@ -1,0 +1,123 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Values",
+            "name": "values",
+            "kind": "Measure"
+        }
+    ],
+    "objects": {
+        "general": {
+            "displayName": "General",
+            "properties": {
+                "databricksUrl": {
+                    "displayName": "Databricks Workspace URL",
+    
+                    "type": {
+                        "text": true
+                    }
+                },
+                "genieSpaceId": {
+                    "displayName": "Genie Space ID",
+                    "type": {
+                        "text": true
+                    }
+                }
+            }
+        },
+        "formatting": {
+            "displayName": "Formatting",
+            "properties": {
+                "fontSize": {
+                    "displayName": "Font Size",
+                    "type": {
+                        "formatting": {
+                            "fontSize": true
+                        }
+                    }
+                },
+                "fontFamily": {
+                    "displayName": "Font Family",
+                    "type": {
+                        "formatting": {
+                            "fontFamily": true
+                        }
+                    }
+                },
+                "backgroundColor": {
+                    "displayName": "Background Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "textColor": {
+                    "displayName": "Text Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "tableBackgroundColor": {
+                    "displayName": "Table Background Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "tableTextColor": {
+                    "displayName": "Table Text Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+            "table": {
+                "rows": {
+                    "select": [
+                        {
+                            "bind": {
+                                "to": "values"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "supportsHighlight": true,
+    "supportsKeyboardFocus": true,
+    "supportsMultiVisualSelection": true,
+    "supportsLandingPage": true,
+    "supportsEmptyDataView": true,
+            "privileges": [
+                {
+                    "name": "WebAccess",
+                    "essential": true,
+                    "parameters": [ "https://*.cloud.databricks.com", "https://*.azuredatabricks.net", "https://genie-api-server.azurewebsites.net" ]
+                },
+                {
+                    "name": "AADAuthentication",
+                    "parameters": {
+                        "COM": "https://genie-api-server.azurewebsites.net"
+                    }
+                }
+            ]
+}

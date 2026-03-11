@@ -1,0 +1,27 @@
+{
+    "visual": {
+        "name": "genieConversationVisual",
+        "displayName": "Genie Conversation Visual",
+        "guid": "genieConversationVisual8665C7228F184560B2389A5385CA7F8B",
+        "visualClassName": "Visual",
+        "version": "1.0.1.9",
+        "description": "A Power BI custom visual that connects to Databricks Genie to answer questions about your data.",
+        "supportUrl": "https://github.com/your-repo/genie-pbi-custom-visual",
+        "gitHubUrl": "https://github.com/your-repo/genie-pbi-custom-visual"
+    },
+    "apiVersion": "5.9.1",
+    "author": {
+        "name": "Kyle Hale",
+        "email": "kyle.hale@databricks.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": null,
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": [],
+    "version": "1.0.1.9"
+}
+

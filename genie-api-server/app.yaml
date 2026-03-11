@@ -1,0 +1,6 @@
+command: ['python', 'main.py']
+
+# Set GENIE_API_TOKEN via workspace env or deployment config (never commit real tokens)
+env:
+- name: 'GENIE_API_TOKEN'
+  value: ''   # Set at deploy time or in workspace environment

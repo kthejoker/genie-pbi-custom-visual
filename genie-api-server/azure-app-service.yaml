@@ -1,0 +1,29 @@
+# Azure App Service Configuration for Genie API Server
+
+# Python version
+python-version: 3.11
+
+# Startup command
+startup-command: python main.py
+
+# Environment variables
+environment-variables:
+  - PYTHONUNBUFFERED=1
+  - PORT=8000
+
+# Health check endpoint
+health-check-path: /health
+
+# Always on (for production)
+always-on: true
+
+# Auto-scaling settings
+auto-scale:
+  min-instances: 1
+  max-instances: 10
+  target-cpu-percentage: 70
+
+# Logging
+logging:
+  level: INFO
+  retention-days: 7
